@@ -1,0 +1,2 @@
+# skibidiserver
+server bue skibidi
